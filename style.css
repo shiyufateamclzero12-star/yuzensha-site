@@ -521,3 +521,4 @@ details[open]>summary::after{margin-top:5px;transform:rotate(225deg)}
 .zk-pair .zk-grid{grid-template-columns:1fr}
 .zk-pair .zk-card>img{aspect-ratio:16/9}
 @media(max-width:760px){.zk-pair{grid-template-columns:1fr}.zk-pair .zk-cat+.zk-cat{margin-top:48px}}
+.zk-soon .zk-body{justify-content:center}

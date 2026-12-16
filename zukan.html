@@ -37,13 +37,13 @@
       <p class="ph-label">展示する生き物</p>
       <h1 class="h-icon"><svg class="ic" aria-hidden="true"><use href="#i-fish"/></svg>生き物図鑑</h1>
       <p>移動水族館の展示やふれあい体験で出会える生き物たちを紹介します。会場では、すんでいる場所やくらし方も一緒にお話しします。</p>
-      <nav class="zk-nav" aria-label="図鑑の分類"><a href="#river">川・池・田んぼの生き物</a><a href="#pond">池や水槽で育てられてきた魚</a><a href="#alien">外来生物</a><a href="#insect">昆虫</a></nav>
+      <nav class="zk-nav" aria-label="図鑑の分類"><a href="#mizube">水辺の生き物</a><a href="#umi">海の生き物</a><a href="#insect">昆虫</a><a href="#alien">外来種</a></nav>
     </div>
   </div>
   <div class="wrap zk-wrap">
-  <section class="zk-cat" id="river" aria-labelledby="river-h">
-    <h2 id="river-h">川・池・田んぼの生き物</h2>
-    <p class="zk-lead">身近な水辺で、昔から子どもたちの遊び相手だった生き物です。</p>
+  <section class="zk-cat" id="mizube" aria-labelledby="mizube-h">
+    <h2 id="mizube-h">水辺の生き物</h2>
+    <p class="zk-lead">川や池、田んぼ、水槽で出会える生き物たち。身近な水辺で、昔から子どもたちの遊び相手でした。</p>
     <div class="zk-grid">
       <article class="zk-card">
         <img loading="lazy" decoding="async" src="photos/menu-medaka-scoop.webp" alt="水中を泳ぐメダカの群れ">
@@ -81,12 +81,6 @@
           <p class="zk-where"><b>会場では</b>カエル釣り</p>
         </div>
       </article>
-    </div>
-  </section>
-  <section class="zk-cat" id="pond" aria-labelledby="pond-h">
-    <h2 id="pond-h">池や水槽で育てられてきた魚</h2>
-    <p class="zk-lead">人が育て、改良してきた魚たち。色や形のちがいを見くらべてみよう。</p>
-    <div class="zk-grid">
       <article class="zk-card">
         <img loading="lazy" decoding="async" src="photos/menu-koi-fishing.webp" alt="竿で釣り上げた鯉">
         <div class="zk-body">
@@ -116,22 +110,20 @@
       </article>
     </div>
   </section>
-  <div class="zk-pair">
-  <section class="zk-cat" id="alien" aria-labelledby="alien-h">
-    <h2 id="alien-h">外来生物</h2>
-    <p class="zk-lead">日本の自然に影響を与えている生き物。正しい付き合い方を学びます。</p>
+  <section class="zk-cat" id="umi" aria-labelledby="umi-h">
+    <h2 id="umi-h">海の生き物</h2>
+    <p class="zk-lead">磯や海で出会える生き物たち。タッチプールで、手ざわりや動きを確かめよう。</p>
     <div class="zk-grid">
-      <article class="zk-card">
-        <img loading="lazy" decoding="async" src="photos/21.webp" alt="餌をハサミでつかむザリガニ">
+      <article class="zk-card zk-soon">
+        <div class="zk-nophoto"><svg class="ic" aria-hidden="true"><use href="#i-fish"/></svg>準備中</div>
         <div class="zk-body">
-          <h3>アメリカザリガニ<small></small></h3>
-          <ul class="zk-tags"><li class="t-place">原産：北アメリカ</li><li class="t-warn">条件付特定外来生物</li></ul>
-          <p>田んぼや池でおなじみですが、もとは外国から来た生き物です。法律で、野外に放したり人に配ったりすることが禁止されています。</p>
-          <p class="zk-where"><b>会場では</b>ザリガニ釣り</p><p class="zk-note">法律のため、ザリガニはお持ち帰りいただけません。</p>
+          <h3>海の生き物は準備中です</h3>
+          <p>磯や海で出会える生き物を、順次ご紹介していきます。</p>
         </div>
       </article>
     </div>
   </section>
+  <div class="zk-pair">
   <section class="zk-cat" id="insect" aria-labelledby="insect-h">
     <h2 id="insect-h">昆虫</h2>
     <p class="zk-lead">夏の雑木林の主役。じっくり観察して、ふれてみよう。</p>
@@ -147,10 +139,25 @@
       </article>
     </div>
   </section>
+  <section class="zk-cat" id="alien" aria-labelledby="alien-h">
+    <h2 id="alien-h">外来種</h2>
+    <p class="zk-lead">もとは外国から来て、日本の自然に影響を与えている生き物。正しい付き合い方を学びます。</p>
+    <div class="zk-grid">
+      <article class="zk-card">
+        <img loading="lazy" decoding="async" src="photos/21.webp" alt="餌をハサミでつかむザリガニ">
+        <div class="zk-body">
+          <h3>アメリカザリガニ<small></small></h3>
+          <ul class="zk-tags"><li class="t-place">原産：北アメリカ</li><li class="t-warn">条件付特定外来生物</li></ul>
+          <p>田んぼや池でおなじみですが、もとは外国から来た生き物です。法律で、野外に放したり人に配ったりすることが禁止されています。</p>
+          <p class="zk-where"><b>会場では</b>ザリガニ釣り</p><p class="zk-note">法律のため、ザリガニはお持ち帰りいただけません。</p>
+        </div>
+      </article>
+    </div>
+  </section>
   </div>
     <div class="zk-more">
       <h2>このほかにも、企画に合わせて展示します</h2>
-      <p>海の生き物や危険生物、四国の絶滅危惧種など、季節や会場、企画に合わせて展示する生き物は変わります。図鑑は順次追加していきます。</p>
+      <p>危険生物や四国の絶滅危惧種など、季節や会場、企画に合わせて展示する生き物は変わります。図鑑は順次追加していきます。</p>
       <a class="button" href="index.html#contact"><svg class="ic" aria-hidden="true"><use href="#i-mail"/></svg>展示する生き物を相談する</a>
     </div>
   </div>
