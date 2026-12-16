@@ -181,6 +181,13 @@ details[open]>summary::after{margin-top:5px;transform:rotate(225deg)}
 .timeline li:last-child .year{background:var(--green);color:white;border-color:var(--green)}
 .timeline li:last-child img{outline:5px solid var(--lime)}
 .archive-link{text-align:right}
+.plans{background:white;margin-top:var(--gap);padding:var(--gap);border-radius:var(--radius)}
+.plans ul{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;padding:0;margin:18px 0 0}
+.plans li{display:flex;flex-direction:column;justify-content:center;gap:6px;min-height:64px;padding:14px 18px;border-radius:14px;background:var(--cream);border:1px solid var(--line);font-weight:700;line-height:1.5;color:var(--ink-strong)}
+.plans li.is-popular{background:#f6fbe3;border:2px solid var(--lime)}
+.plan-badge{display:inline-flex;align-items:center;gap:4px;align-self:flex-start;padding:2px 10px 2px 8px;border-radius:99px;background:var(--lime);color:var(--ink-strong);font-size:.78rem;font-weight:900}
+.plan-badge svg{width:14px;height:14px;fill:var(--ink-strong)}
+@media(max-width:760px){.plans ul{grid-template-columns:1fr}}
 .venues{background:white;margin-top:var(--gap);padding:var(--gap);border-radius:var(--radius)}
 .venues ul{grid-template-columns:repeat(7,minmax(0,1fr));gap:12px;margin:18px 0 0}
 .venues li{display:flex;flex-direction:column;align-items:center;gap:8px;padding:16px 4px;border-radius:14px;background:var(--blue);font-size:.88rem;font-weight:700;line-height:1.5;text-align:center;text-wrap:balance}
