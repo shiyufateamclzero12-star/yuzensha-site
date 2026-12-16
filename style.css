@@ -471,3 +471,53 @@ details[open]>summary::after{margin-top:5px;transform:rotate(225deg)}
   .format{padding-inline:8px}
 }
 @media(max-width:359px){.programs{grid-template-columns:1fr}}
+/* 生き物図鑑 */
+.zk-hero h1{font-size:clamp(1.9rem,4vw,2.6rem);margin:6px 0 12px}
+.zk-hero p{max-width:40em}
+.zk-nav{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
+.zk-nav a{padding:8px 18px;border-radius:99px;background:#fff;border:1px solid var(--line);color:var(--ink-strong);font-weight:700;text-decoration:none}
+.zk-nav a:hover{border-color:var(--green);color:var(--green)}
+.zk-wrap{padding-block:var(--section)}
+.zk-cat+.zk-cat{margin-top:clamp(48px,7vw,80px)}
+.zk-cat h2{font-size:clamp(1.4rem,2.6vw,1.8rem);padding-left:14px;border-left:6px solid var(--lime)}
+.zk-lead{margin:8px 0 24px;color:var(--ink-soft)}
+.zk-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--gap)}
+.zk-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden}
+.zk-card>img,.zk-nophoto{width:100%;aspect-ratio:4/3;object-fit:cover}
+.zk-nophoto{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;background:var(--blue);color:var(--teal);font-weight:700;font-size:.9rem}
+.zk-nophoto .ic{width:40px;height:40px}
+.zk-body{display:flex;flex-direction:column;gap:10px;padding:18px 20px 22px}
+.zk-body h3{font-size:1.25rem;color:var(--ink-strong)}
+.zk-body h3 small{margin-left:6px;font-size:.8rem;color:var(--ink-soft);font-weight:700}
+.zk-tags{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+.zk-tags li{padding:2px 10px;border-radius:99px;font-size:.78rem;font-weight:700;background:var(--blue);color:var(--teal)}
+.zk-tags .t-red{background:#fde8e4;color:#a3321e}
+.zk-tags .t-warn{background:#fff3d6;color:#7a4b00}
+.zk-tags .t-ok{background:#e8f6d4;color:var(--green-deep)}
+.zk-body p{font-size:.95rem;line-height:1.8}
+.zk-where{margin-top:auto;padding-top:10px;border-top:1px dashed var(--line);color:var(--ink-strong)}
+.zk-where b{display:inline-block;margin-right:8px;padding:0 8px;border-radius:6px;background:var(--lime);font-size:.8rem}
+.zk-note{font-size:.85rem!important;color:var(--ink-soft)}
+.zk-more{margin-top:clamp(56px,8vw,88px);padding:clamp(24px,4vw,40px);border-radius:var(--radius);background:var(--cream);text-align:center}
+.zk-more h2{font-size:clamp(1.25rem,2.4vw,1.6rem);margin-bottom:10px}
+.zk-more p{max-width:40em;margin:0 auto 22px}
+@media(max-width:900px){.zk-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:560px){.zk-grid{grid-template-columns:1fr}}
+/* Instagram */
+.insta{display:grid;grid-template-columns:1fr 1.1fr;align-items:center;gap:clamp(28px,5vw,64px)}
+.insta h2{font-size:clamp(1.5rem,2.7vw,2rem);margin:6px 0 14px}
+.insta-account{display:flex;align-items:center;gap:14px;margin:22px 0;padding:14px 18px;border-radius:var(--radius);background:#fff;border:1px solid var(--line)}
+.insta-account .logo{flex:0 0 auto;width:52px;height:52px;border-radius:14px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,#f9a03f,#e1306c 55%,#8a3ab9);color:#fff}
+.insta-account .logo svg{width:28px;height:28px}
+.insta-account b{display:block;color:var(--ink-strong)}
+.insta-account span{font-size:.9rem;color:var(--ink-soft)}
+.insta-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+.insta-grid a{display:block;border-radius:12px;overflow:hidden}
+.insta-grid img{aspect-ratio:1;width:100%;object-fit:cover;transition:transform .3s var(--ease)}
+.insta-grid a:hover img{transform:scale(1.04)}
+@media(max-width:760px){.insta{grid-template-columns:1fr}}
+.zk-pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--gap);margin-top:clamp(48px,7vw,80px)}
+.zk-pair .zk-cat{margin-top:0}
+.zk-pair .zk-grid{grid-template-columns:1fr}
+.zk-pair .zk-card>img{aspect-ratio:16/9}
+@media(max-width:760px){.zk-pair{grid-template-columns:1fr}.zk-pair .zk-cat+.zk-cat{margin-top:48px}}
