@@ -98,6 +98,7 @@ nav .ic{color:#1d8fd6}
 .promise-close h3{font-size:clamp(1.2rem,2.2vw,1.5rem)}
 .promise-close p{margin-top:8px}
 .band-cream{background:var(--cream)}
+.band-sand{background:var(--sand)}
 .band-blue{background:var(--blue)}
 .band-leaf{background:#eaf5e3}
 .concept{margin-top:var(--gap);padding:24px 28px;border:2px solid #9ccfb4;border-radius:var(--radius);background:#fff}
