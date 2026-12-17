@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://shiyufateamclzero12-star.github.io/yuzensha-site/sitemap.xml
+Sitemap: https://yuzensya.jp/sitemap.xml
