@@ -522,3 +522,14 @@ details[open]>summary::after{margin-top:5px;transform:rotate(225deg)}
 .zk-pair .zk-card>img{aspect-ratio:16/9}
 @media(max-width:760px){.zk-pair{grid-template-columns:1fr}.zk-pair .zk-cat+.zk-cat{margin-top:48px}}
 .zk-soon .zk-body{justify-content:center}
+/* お知らせ */
+.news-strip{background:#fff;border-bottom:1px solid var(--line)}
+.news-inner{display:flex;align-items:flex-start;gap:clamp(16px,4vw,48px);padding-block:22px}
+.news-h{flex:0 0 auto;font-size:1.05rem;color:var(--ink-strong);padding:2px 14px;border-left:5px solid var(--lime);line-height:1.6}
+.news-list{flex:1;min-width:0;list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:8px}
+.news-list li{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 14px;font-size:.95rem}
+.news-list time{font-weight:700;color:var(--ink-soft);font-variant-numeric:tabular-nums}
+.news-tag{padding:0 10px;border-radius:99px;background:var(--blue);color:var(--teal);font-size:.78rem;font-weight:700}
+.news-tag.t-club{background:#e8f6d4;color:var(--green-deep)}
+.news-tag.t-event{background:#fff3d6;color:#7a4b00}
+@media(max-width:600px){.news-inner{flex-direction:column;gap:10px}}
